@@ -33,7 +33,7 @@ export default function Admin() {
   return (
     <div className="space-y-8 pb-10">
       <div className="flex justify-between items-center">
-        <h1 className="text-3xl font-serif font-bold text-foreground">Admin Dashboard</h1>
+        <h1 className="type-title text-3xl text-foreground">Admin Dashboard</h1>
         <Button onClick={handleTestEmail} variant="outline" disabled={sendEmail.isPending}>
           <Mail className="w-4 h-4 mr-2" />
           {sendEmail.isPending ? "Sending..." : "Send Test Email"}

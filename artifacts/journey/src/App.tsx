@@ -49,12 +49,12 @@ const clerkAppearance = {
     colorInput: "#ffffff",
     colorInputForeground: "#1a1a2e",
     colorNeutral: "#e5e7eb",
-    fontFamily: "Georgia, serif",
-    borderRadius: "0.5rem",
+    fontFamily: '"Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
+    borderRadius: "1rem",
   },
   elements: {
     rootBox: "w-full flex justify-center",
-    cardBox: "bg-[#faf8f5] rounded-2xl w-[440px] max-w-full overflow-hidden shadow-xl border border-amber-100",
+    cardBox: "bg-[#faf8f5] rounded-3xl w-[440px] max-w-full overflow-hidden shadow-[0_18px_50px_rgba(30,40,60,0.12)] border border-[#eadfce]",
     card: "!shadow-none !border-0 !bg-transparent !rounded-none",
     footer: "!shadow-none !border-0 !bg-transparent !rounded-none",
     headerTitle: "text-[#1e3a5f] font-serif",
@@ -82,17 +82,17 @@ const clerkAppearance = {
 
 function SignInPage() {
   return (
-    <div className="flex min-h-[100dvh] items-center justify-center bg-background px-4 py-8">
+    <main className="flex min-h-[100dvh] items-center justify-center px-4 py-8">
       <SignIn routing="path" path={`${basePath}/sign-in`} signUpUrl={`${basePath}/sign-up`} />
-    </div>
+    </main>
   );
 }
 
 function SignUpPage() {
   return (
-    <div className="flex min-h-[100dvh] items-center justify-center bg-background px-4 py-8">
+    <main className="flex min-h-[100dvh] items-center justify-center px-4 py-8">
       <SignUp routing="path" path={`${basePath}/sign-up`} signInUrl={`${basePath}/sign-in`} />
-    </div>
+    </main>
   );
 }
 
